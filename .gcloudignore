@@ -1,0 +1,12 @@
+.git/
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+data/
+tests/
+*.ipynb
+.DS_Store
+.env
+.env.*
+models/fraud_detection.joblib

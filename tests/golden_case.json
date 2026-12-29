@@ -1,0 +1,9 @@
+{
+    "request": {
+        "step": 294,
+        "type": "CASH_OUT",
+        "amount": 7809301.98
+    },
+    "expected_score": 0.9992559552192688,
+    "expected_flag": true
+}
